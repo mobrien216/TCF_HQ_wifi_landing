@@ -8,7 +8,7 @@ A short welcome page for guests on the Wi-Fi at the Cleveland Foundation headqua
 
 Search `index.html` for:
 
-- `BUILDING LINK`: the "Learn about this building" button
+- `BUILDING LINK`: the "Learn about the building" button
 - `JOIN LINK`: the "Join the community" button
 
 ## Guest Wi-Fi setup
